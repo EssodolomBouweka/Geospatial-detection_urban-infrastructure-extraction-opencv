@@ -5,5 +5,16 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "fiona>=1.10.1",
+    "geopandas>=1.1.2",
+    "ipywidgets>=8.1.8",
+    "jupyter>=1.1.1",
     "kagglehub>=0.3.13",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.0",
+    "pandas>=2.3.3",
+    "plotly>=6.5.1",
+    "quarto>=0.1.0",
+    "shapely>=2.1.2",
+    "voila>=0.5.11",
 ]

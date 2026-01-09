@@ -8,3 +8,54 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+# --- DATASETS (Très important : on ne pousse pas les Go de données) ---
+.cache/
+datasets/
+data/
+*.zip
+*.tar.gz
+*.tiff
+*.tif
+*.jpg
+*.png
+# Note : Si tu veux garder quelques images de démo, mets-les dans un dossier /assets ou /docs
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb
+
+# --- ENVIRONNEMENT VIRTUEL ---
+venv/
+.venv/
+env/
+bin/
+lib/
+develop-eggs/
+dist/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+include/
+
+# --- CONFIGURATION & CLÉS ---
+.env
+.vscode/
+.idea/
+.DS_Store
+
+# --- RAPPORTS & LOGS ---
+*.log
+results/*.csv
+results/*.json
+
+
+# uv
+.venv/
+uv.lock 
